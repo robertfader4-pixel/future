@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vocabulary · A Man from the Future</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">⏳</span><span>A Man from the Future</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="chapter.html?c=1">Chapters</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="exercises.html">Exercises</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">Vocabulary in English only</p>
+      <h1>Study the key words</h1>
+      <p>Filter by chapter, search for a word, and open flashcards. No translations are included.</p>
+    </section>
+    <section class="toolbar soft-panel">
+      <label>Chapter <select id="vocabFilter"><option value="all">All chapters</option></select></label>
+      <label>Search <input id="vocabSearch" type="search" placeholder="future, machine, love..." /></label>
+      <button class="btn small" id="shuffleVocab">Shuffle cards</button>
+    </section>
+    <section id="vocabCards" class="vocab-grid"></section>
+  </main>
+  <footer class="site-footer"><p>Words, sounds, and example sentences.</p></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

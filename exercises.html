@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exercises · A Man from the Future</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">⏳</span><span>A Man from the Future</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="chapter.html?c=1">Chapters</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="exercises.html">Exercises</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">Interactive English practice</p>
+      <h1>Exercises</h1>
+      <p>Vocabulary, grammar, reading comprehension, and writing prompts for each chapter.</p>
+    </section>
+    <section class="toolbar soft-panel">
+      <label>Chapter <select id="exerciseFilter"><option value="all">All chapters</option></select></label>
+      <button class="btn small primary" id="checkAll">Check answers</button>
+      <button class="btn small" id="resetAll">Reset</button>
+    </section>
+    <section id="exerciseList" class="exercise-list"></section>
+  </main>
+  <footer class="site-footer"><p>Practice, check, improve.</p></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
